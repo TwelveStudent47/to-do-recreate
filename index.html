@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do List</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+      .nav-shadow {
+        box-shadow: -4px 0 10px rgba(0, 0, 0, 0.1),
+          4px 0 10px rgba(0, 0, 0, 0.1), 0 -4px 10px rgba(0, 0, 0, 0.1);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="min-h-screen flex justify-center items-center bg-green-200">
+      <!-- Main Container -->
+      <div class="w-6xl">
+        <!-- Header -->
+        <div
+          class="flex justify-between rounded-tl-xl rounded-tr-xl bg-green-600 text-white p-4 nav-shadow"
+        >
+          <!-- Title -->
+          <h1 class="font-bold text-xl">To-Do List</h1>
+          <a href="#" class="bg-[#66BB6A] px-3 py-2 rounded-md">+ New Task</a>
+        </div>
+        <!-- Form Body -->
+        <div class="flex flex-col items-center justify-center h-full p-36 nav-shadow">
+          <h1 class="text-5xl text-green-700">Currently you don't have any task to do.</h1>
+        </div>
+        <!-- Footer -->
+        <div class="text-center nav-shadow bg-green-600 p-4 rounded-bl-xl rounded-bl-xl text-white">&copy; 2025 Webease. All rights reserved.</div>
+      </div>
+    </div>
+  </body>
+</html>
